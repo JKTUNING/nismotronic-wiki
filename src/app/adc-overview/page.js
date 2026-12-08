@@ -72,7 +72,7 @@ export default function ADCOverview() {
 
           <li className='pb-4 font-bold'>Also make sure you select the correct calibration for the sensor, you can do this by right clicking on the voltage vs temperature table and selecting the ADC input option.</li>
 
-          <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#iatsensor'>
+          <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#iatsensor' target='_blank' rel='noopener noreferrer'>
             IAT Setup
           </a>
         </ol>
@@ -88,7 +88,7 @@ export default function ADCOverview() {
 
         <p>Then select the wideband in the drop down list and enable it in the software.</p>
 
-        <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#wideband'>
+        <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#wideband' target='_blank' rel='noopener noreferrer'>
           Wideband Setup
         </a>
       </div>

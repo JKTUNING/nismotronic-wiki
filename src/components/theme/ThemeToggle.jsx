@@ -9,6 +9,8 @@ const ThemeToggle = () => {
   const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
+    // Wait until after hydration so the server and first client render match.
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- mount gate
     setMounted(true)
   }, [])
 

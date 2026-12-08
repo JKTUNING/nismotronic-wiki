@@ -1,49 +1,51 @@
+export const dynamic = 'force-static'
+
 export default function sitemap() {
   return [
     {
-      url: 'https://nismotronicwiki.app.runonflux.io',
+      url: 'https://nismotronicwiki.jktuned.com',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/adc-overview',
+      url: 'https://nismotronicwiki.jktuned.com/adc-overview',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/boost-control',
+      url: 'https://nismotronicwiki.jktuned.com/boost-control',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/demos',
+      url: 'https://nismotronicwiki.jktuned.com/demos',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/gauges',
+      url: 'https://nismotronicwiki.jktuned.com/gauges',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/graphing',
+      url: 'https://nismotronicwiki.jktuned.com/graphing',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/software-basics',
+      url: 'https://nismotronicwiki.jktuned.com/software-basics',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1
     },
     {
-      url: 'https://nismotronicwiki.app.runonflux.io/speed-density',
+      url: 'https://nismotronicwiki.jktuned.com/speed-density',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1

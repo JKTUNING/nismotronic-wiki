@@ -1,3 +1,5 @@
+export const dynamic = 'force-static'
+
 export default function robots() {
   return {
     rules: {
@@ -5,6 +7,6 @@ export default function robots() {
       allow: '/',
       disallow: '/private/'
     },
-    sitemap: 'https://nismotronicwiki.app.runonflux.io/sitemap.xml'
+    sitemap: 'https://nismotronicwiki.jktuned.com/sitemap.xml'
   }
 }
