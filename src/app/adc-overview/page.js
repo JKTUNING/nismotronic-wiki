@@ -69,12 +69,6 @@ export default function ADCOverview() {
           <li>Connect remaining wire from IAT sensor to ADC Ground pin</li>
 
           <li>To enable the sensor in the calibration go to SETUP -`&gt;` Sensors -`&gt;` IAT</li>
-
-          <li className='pb-4 font-bold'>Also make sure you select the correct calibration for the sensor, you can do this by right clicking on the voltage vs temperature table and selecting the ADC input option.</li>
-
-          <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#iatsensor' target='_blank' rel='noopener noreferrer'>
-            IAT Setup
-          </a>
         </ol>
       </div>
       <div className='m-10 mx-auto flex max-w-screen-lg flex-col gap-4 rounded-md border border-gray-300 p-4 shadow-lg shadow-primary/20'>
@@ -87,10 +81,6 @@ export default function ADCOverview() {
         <Image className='w-full lg:w-3/4' src={ADCtop} alt='ADC top' />
 
         <p>Then select the wideband in the drop down list and enable it in the software.</p>
-
-        <a className='text-blue-500' href='https://www.j-k-tuning.com/Help/TCSA_SETUP.html#wideband' target='_blank' rel='noopener noreferrer'>
-          Wideband Setup
-        </a>
       </div>
       <div className='m-10 mx-auto flex max-w-screen-lg flex-col gap-4 rounded-md border border-gray-300 p-4 shadow-lg shadow-primary/20'>
         <h2 className='w-full text-2xl font-bold'>Wiring a switch to an ADC input.</h2>

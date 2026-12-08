@@ -12,14 +12,6 @@ export default function HomePage() {
           <Link className='text-blue-500' href='https://nismotronic.com/' target='_blank' rel='noopener noreferrer'>
             NismoTronicSA Software
           </Link>
-          .
-        </p>
-        <p>
-          For more information about the software, please visit the{' '}
-          <Link className='text-blue-500' href='https://www.j-k-tuning.com/Help/Index.html' target='_blank' rel='noopener noreferrer'>
-            NismoTronicSA Software Support
-          </Link>{' '}
-          page.
         </p>
         <div className='flex flex-wrap justify-evenly gap-10 rounded-md border border-gray-300 p-10 shadow-lg shadow-primary/20'>
           <a className='flex w-1/3 flex-col items-center justify-center rounded-md border border-gray-300 p-4 shadow-lg shadow-primary/20' href='/software-basics'>

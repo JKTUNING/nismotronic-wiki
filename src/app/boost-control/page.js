@@ -14,13 +14,6 @@ export default function BoostControl() {
       <h1 className='w-full text-center text-4xl font-bold'>Boost Control</h1>
       <div className='m-10 mx-auto flex max-w-screen-lg flex-col gap-4 rounded-md border border-gray-300 p-4 shadow-lg shadow-primary/20'>
         <p>This document explains how to install a 3-port boost control solenoid for use with your NismoTronicSA ECU.</p>
-        <p>
-          See EBC{' '}
-          <a href='https://www.j-k-tuning.com/Help/TCSA_BOOST_CONTROL.html#ebcsetup' target='_blank' rel='noopener noreferrer'>
-            Electronic Boost Control
-          </a>{' '}
-          SETUP for information on programming the boost control solenoid operation.
-        </p>
         <p>This document is broken into two sections; External WG Setup and Internal WG Setup.</p>
       </div>
       <div className='m-10 mx-auto flex max-w-screen-lg flex-col gap-4 rounded-md border border-gray-300 p-4 shadow-lg shadow-primary/20'>
