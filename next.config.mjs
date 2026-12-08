@@ -6,7 +6,7 @@ const staticExport = process.env.STATIC_EXPORT === '1'
 // Production policy. Dev adds 'unsafe-eval' for the Next.js dev server.
 // Cloudflare Pages reads the same production policy from public/_headers.
 function contentSecurityPolicy(isProd) {
-  const scriptSrc = isProd ? "'self' 'unsafe-inline'" : "'self' 'unsafe-inline' 'unsafe-eval'"
+  const scriptSrc = isProd ? "'self' 'unsafe-inline' https://static.cloudflareinsights.com" : "'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com"
   const directives = [
     "default-src 'self'",
     "base-uri 'self'",
@@ -17,7 +17,7 @@ function contentSecurityPolicy(isProd) {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: blob:",
     "font-src 'self'",
-    "connect-src 'self'",
+    "connect-src 'self' https://cloudflareinsights.com",
     'frame-src https://www.youtube.com https://www.youtube-nocookie.com',
     "media-src 'self'",
     "worker-src 'self'"
